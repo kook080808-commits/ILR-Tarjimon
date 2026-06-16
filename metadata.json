@@ -1,0 +1,6 @@
+{
+  "name": "ILR Tarjimon",
+  "description": "A powerful, simple translator inspired by Google Translate, powered by Gemini AI. Supports multiple languages with a clean, intuitive interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
